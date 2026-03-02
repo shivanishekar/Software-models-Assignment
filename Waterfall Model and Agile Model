@@ -1,0 +1,67 @@
+1. Difference Between Waterfall Model and Agile Model
+
+->Waterfall Model
+The Waterfall Model is a traditional software development model where development happens step-by-step in a fixed sequence. Each phase must be completed before moving to the next phase.
+
+Phases in Waterfall Model
+         Requirement Analysis
+         System Design
+         Implementation (Coding)
+         Testing
+         Deployment
+         Maintenance
+
+Characteristics
+          Linear and sequential process
+          Requirements are fixed at the beginning
+          Documentation-heavy
+          Testing happens after development
+
+Advantages
+Easy to understand and manage
+Clear structure and documentation
+Suitable for small projects with fixed requirements
+
+Disadvantages
+Changes are difficult after development starts
+Customer feedback comes very late
+High risk if requirements are incorrect
+
+Example
+Banking software with clearly defined requirements.
+
+->Agile Model
+
+The Agile Model is a modern software development approach where software is developed incrementally and iteratively with continuous customer feedback.
+Development happens in small cycles called iterations or sprints.
+
+Characteristics
+          Flexible and adaptive
+          Continuous customer involvement
+          Frequent releases
+          Testing happens continuously
+
+Advantages
+Easy to handle requirement changes
+Faster delivery of working software
+Better customer satisfaction
+Early bug detection
+
+Disadvantages
+Requires strong team collaboration
+Less documentation
+Hard to predict cost and timeline initially
+
+Example
+Mobile apps or e-commerce websites where requirements change frequently.
+
+                                        Waterfall                                           Agile 
+Feature                          	   Waterfall Model	                                    Agile Model
+Process	                                Sequential	                                Iterative & Incremental
+Requirement Changes	                    Difficult	                                           Easy
+Customer Involvement	                     Low	                                             High
+Testing	                             After development	                                   Continuous
+Delivery	                             One final release	                            Multiple small releases
+Flexibility	                               Low	                                             High
+Risk	                                     High	                                             Lower
+Documentation	                             Heavy	                                           Minimal
