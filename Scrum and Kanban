@@ -1,0 +1,55 @@
+2. Difference Between Scrum and Kanban
+
+Both Scrum and Kanban are Agile frameworks used to manage software development work.
+
+->Scrum
+Scrum is an Agile framework where work is divided into fixed time periods called Sprints (usually 2–4 weeks).
+
+Key Roles in Scrum
+Product Owner – Defines requirements
+Scrum Master – Facilitates process
+Development Team – Builds the product
+
+Key Features
+Work planned at start of sprint
+Daily stand-up meetings
+Sprint review & retrospective
+Fixed sprint duration
+
+Advantages
+Clear structure
+Regular feedback
+Team accountability
+
+Example
+Developing new features for an application every 2 weeks.
+
+->Kanban
+Kanban is a visual workflow management method that focuses on continuous delivery without fixed iterations.
+
+Work items move through columns like:
+To Do → In Progress → Testing → Done
+
+Key Features
+Continuous workflow
+No fixed sprint time
+Visual task board
+Limits work in progress (WIP)
+
+Advantages
+Flexible workflow
+Faster delivery
+Easy to track progress
+
+Example
+Support or maintenance teams handling continuous tasks.
+
+                                   Scrum                                       Kanban 
+Feature	                           Scrum	                                     Kanban
+Work Style	                      Sprint-based	                            Continuous flow
+Time Duration                  	Fixed iterations	                          No fixed time
+Roles	                            Defined roles	                           No mandatory roles
+Planning	                   Sprint planning required	                     On-demand planning
+Changes During Work	           Not allowed in sprint	                       Allowed anytime
+Board Usage	                     Scrum board	                                 Kanban board
+Best For	Development projects	Support & maintenance
